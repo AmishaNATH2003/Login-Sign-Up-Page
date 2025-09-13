@@ -1,0 +1,197 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff6ec4);
+  padding: 20px; /* spacing for smaller screens */
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.container h2 {
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.input-field {
+  width: 100%;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.input-field input:focus {
+  border-bottom-color: #764ba2;
+}
+
+.input-field i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+.forgot {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.forgot a {
+  font-size: 13px;
+  text-decoration: none;
+  color: #764ba2;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.or {
+  margin: 20px 0 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.social-icons a {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  transition: 0.3s;
+  font-size: 18px;
+}
+
+.social-icons a:nth-child(1) {
+  background: #333; /* GitHub */
+}
+
+.social-icons a:nth-child(2) {
+  background: #1DA1F2; /* Twitter */
+}
+
+.social-icons a:nth-child(3) {
+  background: #DB4437; /* Google */
+}
+
+.social-icons a:hover {
+  transform: scale(1.1);
+}
+
+.signup {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.signup a {
+  text-decoration: none;
+  color: #764ba2;
+  font-weight: 500;
+}
+
+/* -------------------
+   RESPONSIVE DESIGN
+------------------- */
+
+/* For small tablets & large phones */
+@media (max-width: 600px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  .container h2 {
+    font-size: 24px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .social-icons a {
+    height: 35px;
+    width: 35px;
+    font-size: 16px;
+  }
+}
+
+/* For extra small phones */
+@media (max-width: 400px) {
+  .container {
+    padding: 25px 15px;
+  }
+
+  .container h2 {
+    font-size: 20px;
+  }
+
+  .input-field input {
+    font-size: 14px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .social-icons a {
+    height: 32px;
+    width: 32px;
+    font-size: 14px;
+  }
+
+  .or,
+  .signup {
+    font-size: 12px;
+  }
+}
